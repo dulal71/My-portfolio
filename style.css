@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+.dm-sans{
+  font-family: "DM Sans", sans-serif;
+  font-style: normal;
+}
+body{
+    background-color: rgba(33, 33, 33, 1);
+}
+
+:root{
+    --light-green:rgba(39, 174, 96, 1);
+    --white:#FFFFFF;
+    --gray:rgba(130, 130, 130, 1);
+}
+.hover:hover {
+    color: var(--light-green);
+    cursor: pointer;
+    transition: all 1s linear;
+
+}
+.btn{
+    background-color: var(--light-green);
+    margin-top:20px;
+    padding:10px 27px ;
+    color: var(--white);
+font-size: 1rem;
+font-weight: 500;
+border: none;
+
+}
+.sub-btn{
+   background: transparent;
+    border: 1px solid var(--white);
+    margin-top:20px;
+    padding:12px 27px ;
+    color: var(--white);
+font-size: 1rem;
+font-weight: 500;
+
+}
+.title{
+    font-size:3rem ;
+    color: var(--white);
+    font-weight: bold;
+}
+.sup-title{
+   font-size: 1.5rem; 
+   color: var(--gray);
+
+}
+nav{
+  max-width: 1000px;
+  margin: 28px auto; 
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+}
+.logo{
+    color: var(--white);
+    font-size: 2rem;
+    font-weight: bold;
+    font-style: italic;
+}
+.links{
+    display: flex;
+    gap:40px;
+    align-items: center;
+}
+.link{
+    list-style: none;
+}
+.link a{
+    color: var(--white);
+    font-size:1rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+#hero{
+  max-width: 1000px;
+  margin: 100px auto;
+  padding:20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-contant{
+    max-width: 500px;
+}
+.hero-btn{
+    display: flex;
+    gap:20px;
+}
+.hero-img{
+   max-width:400px;
+    border-radius: 20%;
+    text-align: center;
+    box-shadow:0 10px 20px 0px var(--light-green) ;
+    
+
+ 
+}
+.hero-img img{
+ width:70%;  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:576px) {
+  nav{
+    margin: 20px 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}  
+#hero{
+  margin: 100px auto;
+  margin: 20px 40px;
+  padding:20px 0;
+  gap:50px;
+  flex-direction: column-reverse;
+ 
+}
+
+    
+}
