@@ -43,6 +43,12 @@ font-size: 1rem;
 font-weight: 500;
 
 }
+.center-title {
+   font-size:3rem ;
+    color: var(--white);
+    font-weight: bold; 
+    text-align: center; 
+}
 .title{
     font-size:3rem ;
     color: var(--white);
@@ -53,12 +59,18 @@ font-weight: 500;
    color: var(--gray);
 
 }
+h5{
+    font-size:1rem ;
+    font-weight: bold;
+    color: var(--white);
+}
 nav{
   max-width: 1000px;
   margin: 28px auto; 
   display: flex; 
   justify-content: space-between;
   align-items: center;
+  
 }
 .logo{
     color: var(--white);
@@ -109,11 +121,49 @@ nav{
  width:70%;  
 }
 
+#about{
+   max-width:1000px; 
+   margin: 50px auto;
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: center;
+   gap:40px;
+}
+.about-contant{
+    max-width:800px;
 
+}
+.about-me{
+    font-size:1rem;
+    color: var(--white);
+    line-height:1.5rem;
+}
+.about-container{
+      max-width:1000px; 
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap:40px;
 
-
-
-
+}
+.about-card{
+padding: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap:0.5rem;
+box-shadow:0 0px 10px 0px var(--light-green) ;
+ 
+}
+.dot-circle{
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#363535 ;
+}
 
 
 
@@ -134,12 +184,20 @@ nav{
   gap: 20px;
 }  
 #hero{
-  margin: 100px auto;
   margin: 20px 40px;
   padding:20px 0;
   gap:50px;
   flex-direction: column-reverse;
  
+}
+#about{
+   max-width:1000px; 
+   margin: 50px 40px;
+}
+.about-container{
+    grid-template-columns: repeat(1 , 1fr);
+    gap:30px;
+
 }
 
     
